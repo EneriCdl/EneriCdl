@@ -4,9 +4,7 @@
 
 ![STM32](https://img.shields.io/badge/STM32-F103C8T6-03234B?logo=stmicroelectronics)
 ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)
 ![Keil](https://img.shields.io/badge/Keil-MDK--ARM-8CC84B)
-![PyQt6](https://img.shields.io/badge/PyQt-6-41CD52?logo=qt&logoColor=white)
 
 **目前在学** `模电信号调理` `立创EDA / PCB设计` `STM32 HAL库进阶`
 
@@ -16,7 +14,7 @@
 
 **[stm32-env-monitor](https://github.com/EneriCdl/stm32-env-monitor)** — STM32 环境数据采集与可视化系统
 - STM32F103C8T6 · DHT22 · 光敏电阻 · OLED · 蜂鸣器告警
-- PyQt6 上位机：实时波形 / CSV存储 / 异常检测
+- Python/PyQt6 上位机（AI辅助开发）：实时波形 / CSV存储 / 异常检测
 - 串口 JSON 协议 · DMA+ADC · I2C · 单总线
 
 ---
