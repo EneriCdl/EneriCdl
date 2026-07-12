@@ -14,6 +14,8 @@ wiring sensors · writing firmware · learning circuits from scratch
 
 ---
 
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
 ### 📌 项目
 
 **[stm32-env-monitor](https://github.com/EneriCdl/stm32-env-monitor)** — STM32 环境数据采集与可视化系统
