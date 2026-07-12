@@ -11,9 +11,6 @@ wiring sensors · writing firmware · learning circuits from scratch
 ![Keil](https://img.shields.io/badge/Keil-MDK--ARM-8CC84B)
 
 **目前在学** `模电信号调理` `立创EDA / PCB设计` `STM32 HAL库进阶`
-
----
-
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ### 📌 项目
