@@ -1,7 +1,7 @@
 ### Hi, I'm 徐志浩
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=555555&center=true&vCenter=true&width=500&lines=wiring+sensors%2C+writing+firmware%2C+learning+circuits+from+scratch">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=555555&center=falsecenter=true&vCenter=truevCenter=false&width=420&lines=wiring+sensors%2C+writing+firmware%2C+learning+circuits+from+scratch">
 </p>
 
 五邑大学 电子信息工程（集成电路）· 大一升大二
