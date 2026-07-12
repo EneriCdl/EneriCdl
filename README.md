@@ -8,8 +8,6 @@
 
 **目前在学** `模电信号调理` `立创EDA / PCB设计` `STM32 HAL库进阶`
 
----
-
 ### 📌 项目
 
 **[stm32-env-monitor](https://github.com/EneriCdl/stm32-env-monitor)** — STM32 环境数据采集与可视化系统
@@ -17,8 +15,3 @@
 - Python/PyQt6 上位机（AI辅助开发）：实时波形 / CSV存储 / 异常检测
 - 串口 JSON 协议 · DMA+ADC · I2C · 单总线
 
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EneriCdl&show_icons=true&hide_title=true&theme=default" height="140">
-</p>
