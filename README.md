@@ -1,8 +1,8 @@
 ### Hi, I'm 徐志浩
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=555555&center=falsecenter=true&vCenter=truevCenter=false&width=420&lines=wiring+sensors%2C+writing+firmware%2C+learning+circuits+from+scratch">
-</p>
+wiring sensors · writing firmware · learning circuits from scratch
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 五邑大学 电子信息工程（集成电路）· 大一升大二
 
