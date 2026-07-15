@@ -4,7 +4,7 @@ Wiring Sensors · Writing Firmware · Learning Circuits
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-五邑大学 电子信息工程（集成电路）· 大一升大二
+五邑大学 电子信息工程（集成电路）· 大二
 
 ![STM32](https://img.shields.io/badge/STM32-F103C8T6-03234B?logo=stmicroelectronics)
 ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white)
